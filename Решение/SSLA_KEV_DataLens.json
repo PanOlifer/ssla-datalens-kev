@@ -1,0 +1,1970 @@
+{
+  "export": {
+    "version": "v1",
+    "entries": {
+      "connection": {
+        "6": {
+          "connection": {
+            "name": "KEV · CSV",
+            "db_type": "file",
+            "sources": [
+              {
+                "id": "c2e73cd3-9a4a-5969-b892-af70deb31b8a",
+                "title": "KEV_DataLens.csv",
+                "file_id": "******"
+              }
+            ],
+            "workbook_id": null,
+            "allow_extracts": "off",
+            "component_errors": {
+              "items": []
+            },
+            "data_export_forbidden": "off"
+          }
+        }
+      },
+      "widget": {
+        "1": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [
+                  {
+                    "guid": "added_month_ssla",
+                    "type": "DIMENSION",
+                    "title": "added_month",
+                    "source": "added_month",
+                    "data_type": "date",
+                    "datasetId": "5",
+                    "direction": "ASC"
+                  }
+                ],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [],
+                "shapes": [],
+                "filters": [],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "5"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {},
+                "visualization": {
+                  "id": "column",
+                  "allowSort": true,
+                  "allowFilters": true,
+                  "allowColors": true,
+                  "name": "label_visualization-column",
+                  "type": "column",
+                  "iconProps": {
+                    "id": "visColumn",
+                    "width": "24"
+                  },
+                  "allowLabels": true,
+                  "placeholders": [
+                    {
+                      "id": "x",
+                      "type": "x",
+                      "items": [
+                        {
+                          "cast": "date",
+                          "guid": "added_month_ssla",
+                          "type": "DIMENSION",
+                          "title": "added_month",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "added_month",
+                          "formula": "",
+                          "virtual": false,
+                          "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                          "calc_mode": "direct",
+                          "data_type": "date",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "date",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "datasetId": "5",
+                          "datasetName": "KEV · Датасет",
+                          "id": "dimension-5"
+                        }
+                      ],
+                      "title": "section_x",
+                      "required": false,
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "MM.YYYY",
+                        "holidays": "off",
+                        "axisModeMap": {
+                          "added_month_ssla": "continuous"
+                        }
+                      },
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "capacity": 2
+                    },
+                    {
+                      "id": "y",
+                      "type": "y",
+                      "items": [
+                        {
+                          "cast": "integer",
+                          "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                          "type": "MEASURE",
+                          "title": "Количество CVE",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "COUNTD([cve_id])",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "integer",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "COUNTD([cve_id_ssla])",
+                          "default_value": null,
+                          "autoaggregated": true,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "integer",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": true,
+                          "datasetId": "5",
+                          "datasetName": "KEV · Датасет",
+                          "id": "measure-10"
+                        }
+                      ],
+                      "title": "section_y",
+                      "required": false,
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "MM.YYYY",
+                        "nulls": "ignore",
+                        "scale": "auto",
+                        "scaleValue": "min-max"
+                      },
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {}
+                    }
+                  ],
+                  "allowSegments": true,
+                  "labelsCapacity": 1,
+                  "availableLabelModes": [
+                    "absolute"
+                  ]
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "cve_id_ssla",
+                      "title": "cve_id",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vendor_ssla",
+                      "title": "vendor",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "product_ssla",
+                      "title": "product",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_date_ssla",
+                      "title": "added_date",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_year_ssla",
+                      "title": "added_year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_month_ssla",
+                      "title": "added_month",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "due_date_ssla",
+                      "title": "due_date",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "window_days_ssla",
+                      "title": "window_days",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "ransomware_status_ssla",
+                      "title": "ransomware_status",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "629344b3-0d70-5e27-b5f5-1a7d79399830",
+                      "title": "short_window_days",
+                      "calc_mode": "parameter"
+                    },
+                    {
+                      "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                      "title": "Количество CVE",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e7526af-f21e-5510-86f3-ff5371420657",
+                      "title": "Статус ransomware",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "33803efb-e66a-5038-9ff4-9996ae4a832c",
+                      "title": "Доля подтверждённых",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5",
+                      "title": "Категория срока",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "Включения в KEV по месяцам",
+            "type": "d3_wizard_node",
+            "version": null
+          }
+        },
+        "2": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [
+                  {
+                    "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                    "type": "MEASURE",
+                    "title": "Количество CVE",
+                    "source": "",
+                    "data_type": "integer",
+                    "datasetId": "5",
+                    "direction": "DESC"
+                  }
+                ],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [],
+                "shapes": [],
+                "filters": [],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "5"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {
+                  "limit": 10,
+                  "pagination": "on"
+                },
+                "visualization": {
+                  "id": "flatTable",
+                  "allowSort": true,
+                  "allowFilters": true,
+                  "allowColors": true,
+                  "name": "label_visualization-flat-table",
+                  "type": "table",
+                  "iconProps": {
+                    "id": "visFlatTable",
+                    "width": "24"
+                  },
+                  "placeholders": [
+                    {
+                      "id": "flat-table-columns",
+                      "type": "flat-table-columns",
+                      "items": [
+                        {
+                          "cast": "string",
+                          "guid": "vendor_ssla",
+                          "type": "DIMENSION",
+                          "title": "vendor",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "vendor",
+                          "formula": "",
+                          "virtual": false,
+                          "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                          "calc_mode": "direct",
+                          "data_type": "string",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "string",
+                          "aggregation_locked": false,
+                          "has_auto_aggregation": false,
+                          "datasetId": "5",
+                          "datasetName": "KEV · Датасет",
+                          "id": "dimension-1"
+                        },
+                        {
+                          "cast": "integer",
+                          "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                          "type": "MEASURE",
+                          "title": "Количество CVE",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "COUNTD([cve_id])",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "integer",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "COUNTD([cve_id_ssla])",
+                          "default_value": null,
+                          "autoaggregated": true,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "integer",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": true,
+                          "datasetId": "5",
+                          "datasetName": "KEV · Датасет",
+                          "id": "measure-10"
+                        }
+                      ],
+                      "title": "section_columns",
+                      "required": true,
+                      "settings": {
+                        "groupping": "on"
+                      },
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {}
+                    }
+                  ],
+                  "allowLayerFilters": false
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "cve_id_ssla",
+                      "title": "cve_id",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vendor_ssla",
+                      "title": "vendor",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "product_ssla",
+                      "title": "product",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_date_ssla",
+                      "title": "added_date",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_year_ssla",
+                      "title": "added_year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_month_ssla",
+                      "title": "added_month",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "due_date_ssla",
+                      "title": "due_date",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "window_days_ssla",
+                      "title": "window_days",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "ransomware_status_ssla",
+                      "title": "ransomware_status",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "629344b3-0d70-5e27-b5f5-1a7d79399830",
+                      "title": "short_window_days",
+                      "calc_mode": "parameter"
+                    },
+                    {
+                      "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                      "title": "Количество CVE",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e7526af-f21e-5510-86f3-ff5371420657",
+                      "title": "Статус ransomware",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "33803efb-e66a-5038-9ff4-9996ae4a832c",
+                      "title": "Доля подтверждённых",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5",
+                      "title": "Категория срока",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "Производители и проекты по числу CVE",
+            "type": "table_wizard_node",
+            "version": null
+          }
+        },
+        "3": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [
+                  {
+                    "cast": "integer",
+                    "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                    "type": "MEASURE",
+                    "title": "Количество CVE",
+                    "valid": true,
+                    "hidden": false,
+                    "source": "",
+                    "formula": "COUNTD([cve_id])",
+                    "virtual": false,
+                    "avatar_id": null,
+                    "calc_mode": "formula",
+                    "data_type": "integer",
+                    "managed_by": "user",
+                    "aggregation": "none",
+                    "description": "",
+                    "ui_settings": "",
+                    "guid_formula": "COUNTD([cve_id_ssla])",
+                    "default_value": null,
+                    "autoaggregated": true,
+                    "lock_aggregation": false,
+                    "value_constraint": null,
+                    "initial_data_type": "integer",
+                    "aggregation_locked": true,
+                    "has_auto_aggregation": true,
+                    "datasetId": "5",
+                    "datasetName": "KEV · Датасет",
+                    "id": "measure-10",
+                    "mode": "absolute",
+                    "formatting": {
+                      "format": "number",
+                      "prefix": "",
+                      "postfix": "",
+                      "labelMode": "absolute",
+                      "precision": 0,
+                      "showRankDelimiter": true
+                    }
+                  }
+                ],
+                "shapes": [],
+                "filters": [],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "5"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {
+                  "totals": "on"
+                },
+                "visualization": {
+                  "id": "donut",
+                  "allowSort": true,
+                  "allowFilters": true,
+                  "name": "label_visualization-donut",
+                  "type": "pie",
+                  "hidden": false,
+                  "iconProps": {
+                    "id": "visDonut",
+                    "width": "24"
+                  },
+                  "allowLabels": true,
+                  "highchartsId": "pie",
+                  "labelsCapacity": 1,
+                  "allowLayerFilters": false,
+                  "availableLabelModes": [
+                    "absolute",
+                    "percent"
+                  ],
+                  "placeholders": [
+                    {
+                      "id": "dimensions",
+                      "type": "dimensions",
+                      "items": [
+                        {
+                          "cast": "string",
+                          "guid": "2e7526af-f21e-5510-86f3-ff5371420657",
+                          "type": "DIMENSION",
+                          "title": "Статус ransomware",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "IF [ransomware_status] = \"Known\" THEN \"Подтверждена связь\" ELSE \"Неизвестно\" END",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "string",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "IF [ransomware_status_ssla] = \"Known\" THEN \"Подтверждена связь\" ELSE \"Неизвестно\" END",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "string",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": false,
+                          "datasetId": "5",
+                          "datasetName": "KEV · Датасет",
+                          "id": "dimension-11"
+                        }
+                      ],
+                      "title": "section_categories",
+                      "required": false,
+                      "settings": {},
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "capacity": 1
+                    },
+                    {
+                      "id": "colors",
+                      "type": "colors",
+                      "items": [],
+                      "title": "section_color",
+                      "required": false,
+                      "settings": {},
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "capacity": 1
+                    },
+                    {
+                      "id": "measures",
+                      "type": "measures",
+                      "items": [
+                        {
+                          "cast": "integer",
+                          "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                          "type": "MEASURE",
+                          "title": "Количество CVE",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "COUNTD([cve_id])",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "integer",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "COUNTD([cve_id_ssla])",
+                          "default_value": null,
+                          "autoaggregated": true,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "integer",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": true,
+                          "datasetId": "5",
+                          "datasetName": "KEV · Датасет",
+                          "id": "measure-10"
+                        }
+                      ],
+                      "title": "section_measures",
+                      "required": true,
+                      "settings": {},
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "capacity": 1
+                    }
+                  ]
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "cve_id_ssla",
+                      "title": "cve_id",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vendor_ssla",
+                      "title": "vendor",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "product_ssla",
+                      "title": "product",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_date_ssla",
+                      "title": "added_date",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_year_ssla",
+                      "title": "added_year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_month_ssla",
+                      "title": "added_month",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "due_date_ssla",
+                      "title": "due_date",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "window_days_ssla",
+                      "title": "window_days",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "ransomware_status_ssla",
+                      "title": "ransomware_status",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "629344b3-0d70-5e27-b5f5-1a7d79399830",
+                      "title": "short_window_days",
+                      "calc_mode": "parameter"
+                    },
+                    {
+                      "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                      "title": "Количество CVE",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e7526af-f21e-5510-86f3-ff5371420657",
+                      "title": "Статус ransomware",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "33803efb-e66a-5038-9ff4-9996ae4a832c",
+                      "title": "Доля подтверждённых",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5",
+                      "title": "Категория срока",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "Связь с кампаниями программ-вымогателей",
+            "type": "d3_wizard_node",
+            "version": null
+          }
+        },
+        "4": {
+          "widget": {
+            "data": {
+              "shared": {
+                "sort": [
+                  {
+                    "guid": "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5",
+                    "type": "DIMENSION",
+                    "title": "Категория срока",
+                    "source": "",
+                    "data_type": "string",
+                    "datasetId": "5",
+                    "direction": "ASC"
+                  }
+                ],
+                "type": "datalens",
+                "links": [],
+                "colors": [],
+                "labels": [
+                  {
+                    "cast": "integer",
+                    "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                    "type": "MEASURE",
+                    "title": "Количество CVE",
+                    "valid": true,
+                    "hidden": false,
+                    "source": "",
+                    "formula": "COUNTD([cve_id])",
+                    "virtual": false,
+                    "avatar_id": null,
+                    "calc_mode": "formula",
+                    "data_type": "integer",
+                    "managed_by": "user",
+                    "aggregation": "none",
+                    "description": "",
+                    "ui_settings": "",
+                    "guid_formula": "COUNTD([cve_id_ssla])",
+                    "default_value": null,
+                    "autoaggregated": true,
+                    "lock_aggregation": false,
+                    "value_constraint": null,
+                    "initial_data_type": "integer",
+                    "aggregation_locked": true,
+                    "has_auto_aggregation": true,
+                    "datasetId": "5",
+                    "datasetName": "KEV · Датасет",
+                    "id": "measure-10",
+                    "mode": "absolute"
+                  }
+                ],
+                "shapes": [],
+                "filters": [],
+                "updates": [],
+                "version": "15",
+                "segments": [],
+                "tooltips": [],
+                "datasetsIds": [
+                  "5"
+                ],
+                "hierarchies": [],
+                "colorsConfig": {},
+                "shapesConfig": {},
+                "extraSettings": {
+                  "labelsPosition": "outside"
+                },
+                "visualization": {
+                  "id": "column",
+                  "allowSort": true,
+                  "allowFilters": true,
+                  "allowColors": true,
+                  "name": "label_visualization-column",
+                  "type": "column",
+                  "iconProps": {
+                    "id": "visColumn",
+                    "width": "24"
+                  },
+                  "allowLabels": true,
+                  "placeholders": [
+                    {
+                      "id": "x",
+                      "type": "x",
+                      "items": [
+                        {
+                          "cast": "string",
+                          "guid": "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5",
+                          "type": "DIMENSION",
+                          "title": "Категория срока",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "IF [window_days] <= [short_window_days] THEN \"Не более порога\" ELSE \"Свыше порога\" END",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "string",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "IF [window_days_ssla] <= [629344b3-0d70-5e27-b5f5-1a7d79399830] THEN \"Не более порога\" ELSE \"Свыше порога\" END",
+                          "default_value": null,
+                          "autoaggregated": false,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "string",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": false,
+                          "datasetId": "5",
+                          "datasetName": "KEV · Датасет",
+                          "id": "dimension-13"
+                        }
+                      ],
+                      "title": "section_x",
+                      "required": false,
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "MM.YYYY",
+                        "holidays": "off",
+                        "axisModeMap": {
+                          "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5": "discrete"
+                        }
+                      },
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "capacity": 2
+                    },
+                    {
+                      "id": "y",
+                      "type": "y",
+                      "items": [
+                        {
+                          "cast": "integer",
+                          "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                          "type": "MEASURE",
+                          "title": "Количество CVE",
+                          "valid": true,
+                          "hidden": false,
+                          "source": "",
+                          "formula": "COUNTD([cve_id])",
+                          "virtual": false,
+                          "avatar_id": null,
+                          "calc_mode": "formula",
+                          "data_type": "integer",
+                          "managed_by": "user",
+                          "aggregation": "none",
+                          "description": "",
+                          "ui_settings": "",
+                          "guid_formula": "COUNTD([cve_id_ssla])",
+                          "default_value": null,
+                          "autoaggregated": true,
+                          "lock_aggregation": false,
+                          "value_constraint": null,
+                          "initial_data_type": "integer",
+                          "aggregation_locked": true,
+                          "has_auto_aggregation": true,
+                          "datasetId": "5",
+                          "datasetName": "KEV · Датасет",
+                          "id": "measure-10"
+                        }
+                      ],
+                      "title": "section_y",
+                      "required": false,
+                      "settings": {
+                        "grid": "on",
+                        "type": "linear",
+                        "title": "off",
+                        "gridStep": "auto",
+                        "hideLabels": "no",
+                        "labelsView": "auto",
+                        "titleValue": "",
+                        "gridStepValue": 50,
+                        "axisFormatMode": "auto",
+                        "axisVisibility": "show",
+                        "axisLabelFormating": {},
+                        "axisLabelDateFormat": "MM.YYYY",
+                        "nulls": "ignore",
+                        "scale": "auto",
+                        "scaleValue": "min-max"
+                      },
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {}
+                    }
+                  ],
+                  "allowSegments": true,
+                  "labelsCapacity": 1,
+                  "availableLabelModes": [
+                    "absolute"
+                  ]
+                },
+                "geopointsConfig": {},
+                "datasetsPartialFields": [
+                  [
+                    {
+                      "guid": "cve_id_ssla",
+                      "title": "cve_id",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "vendor_ssla",
+                      "title": "vendor",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "product_ssla",
+                      "title": "product",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_date_ssla",
+                      "title": "added_date",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_year_ssla",
+                      "title": "added_year",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "added_month_ssla",
+                      "title": "added_month",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "due_date_ssla",
+                      "title": "due_date",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "window_days_ssla",
+                      "title": "window_days",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "ransomware_status_ssla",
+                      "title": "ransomware_status",
+                      "calc_mode": "direct"
+                    },
+                    {
+                      "guid": "629344b3-0d70-5e27-b5f5-1a7d79399830",
+                      "title": "short_window_days",
+                      "calc_mode": "parameter"
+                    },
+                    {
+                      "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                      "title": "Количество CVE",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2e7526af-f21e-5510-86f3-ff5371420657",
+                      "title": "Статус ransomware",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "33803efb-e66a-5038-9ff4-9996ae4a832c",
+                      "title": "Доля подтверждённых",
+                      "calc_mode": "formula"
+                    },
+                    {
+                      "guid": "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5",
+                      "title": "Категория срока",
+                      "calc_mode": "formula"
+                    }
+                  ]
+                ]
+              }
+            },
+            "name": "Интервал до срока CISA относительно порога",
+            "type": "d3_wizard_node",
+            "version": null
+          }
+        }
+      },
+      "dash": {
+        "0": {
+          "dash": {
+            "name": "Известные эксплуатируемые уязвимости — CISA KEV",
+            "data": {
+              "salt": "0.75193705912264",
+              "counter": 40,
+              "settings": {
+                "hideTabs": true,
+                "expandTOC": false,
+                "globalParams": {},
+                "loadPriority": "charts",
+                "hideDashTitle": false,
+                "silentLoading": false,
+                "autoupdateInterval": null,
+                "dependentSelectors": true,
+                "loadOnlyVisibleCharts": true,
+                "maxConcurrentRequests": null
+              },
+              "tabs": [
+                {
+                  "id": "Kev",
+                  "title": "Каталог CISA KEV",
+                  "layout": [
+                    {
+                      "i": "top",
+                      "x": 0,
+                      "y": 0,
+                      "w": 36,
+                      "h": 3
+                    },
+                    {
+                      "i": "ctrl",
+                      "x": 0,
+                      "y": 3,
+                      "w": 36,
+                      "h": 4
+                    },
+                    {
+                      "i": "Wd1",
+                      "x": 0,
+                      "y": 7,
+                      "w": 21,
+                      "h": 16
+                    },
+                    {
+                      "i": "Wd2",
+                      "x": 21,
+                      "y": 7,
+                      "w": 15,
+                      "h": 16
+                    },
+                    {
+                      "i": "Wd3",
+                      "x": 0,
+                      "y": 23,
+                      "w": 18,
+                      "h": 14
+                    },
+                    {
+                      "i": "Wd4",
+                      "x": 18,
+                      "y": 23,
+                      "w": 18,
+                      "h": 14
+                    },
+                    {
+                      "i": "foot",
+                      "x": 0,
+                      "y": 37,
+                      "w": 36,
+                      "h": 6
+                    }
+                  ],
+                  "items": [
+                    {
+                      "id": "top",
+                      "type": "text",
+                      "data": {
+                        "text": "**Практикум СГЮА** · Что меняется при выборе года, производителя и порога? Включения в каталог по 18.12.2026. Единица счёта — уникальный CVE.",
+                        "autoHeight": false,
+                        "background": {
+                          "color": "transparent"
+                        }
+                      },
+                      "namespace": "default"
+                    },
+                    {
+                      "id": "ctrl",
+                      "type": "group_control",
+                      "data": {
+                        "group": [
+                          {
+                            "id": "Yr",
+                            "title": "Год включения",
+                            "width": "",
+                            "source": {
+                              "required": false,
+                              "showHint": false,
+                              "showTitle": true,
+                              "accentType": null,
+                              "elementType": "select",
+                              "titlePlacement": "left",
+                              "multiselectable": false,
+                              "datasetId": "5",
+                              "fieldType": "integer",
+                              "datasetFieldId": "added_year_ssla",
+                              "datasetFieldType": "DIMENSION"
+                            },
+                            "defaults": {
+                              "added_year_ssla": ""
+                            },
+                            "namespace": "default",
+                            "impactType": "currentTab",
+                            "sourceType": "dataset",
+                            "impactTabsIds": [
+                              "Kev"
+                            ],
+                            "placementMode": "auto"
+                          },
+                          {
+                            "id": "Vn",
+                            "title": "Производитель / проект",
+                            "width": "",
+                            "source": {
+                              "required": false,
+                              "showHint": false,
+                              "showTitle": true,
+                              "accentType": null,
+                              "elementType": "select",
+                              "titlePlacement": "left",
+                              "multiselectable": false,
+                              "datasetId": "5",
+                              "fieldType": "string",
+                              "datasetFieldId": "vendor_ssla",
+                              "datasetFieldType": "DIMENSION"
+                            },
+                            "defaults": {
+                              "vendor_ssla": ""
+                            },
+                            "namespace": "default",
+                            "impactType": "currentTab",
+                            "sourceType": "dataset",
+                            "impactTabsIds": [
+                              "Kev"
+                            ],
+                            "placementMode": "auto"
+                          },
+                          {
+                            "id": "Dy",
+                            "title": "Порог, дней",
+                            "width": "",
+                            "source": {
+                              "required": true,
+                              "showHint": false,
+                              "showTitle": true,
+                              "accentType": null,
+                              "elementType": "select",
+                              "titlePlacement": "left",
+                              "multiselectable": false,
+                              "fieldName": "short_window_days",
+                              "defaultValue": "14",
+                              "acceptableValues": [
+                                {
+                                  "title": "7",
+                                  "value": "7"
+                                },
+                                {
+                                  "title": "14",
+                                  "value": "14"
+                                },
+                                {
+                                  "title": "21",
+                                  "value": "21"
+                                },
+                                {
+                                  "title": "30",
+                                  "value": "30"
+                                }
+                              ]
+                            },
+                            "defaults": {
+                              "short_window_days": "14"
+                            },
+                            "namespace": "default",
+                            "impactType": "currentTab",
+                            "sourceType": "manual",
+                            "impactTabsIds": [
+                              "Kev"
+                            ],
+                            "placementMode": "auto"
+                          }
+                        ],
+                        "autoHeight": false,
+                        "buttonApply": false,
+                        "buttonReset": true,
+                        "showGroupName": false,
+                        "updateControlsOnChange": false
+                      },
+                      "namespace": "default"
+                    },
+                    {
+                      "id": "Wd1",
+                      "type": "widget",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "T1",
+                            "hint": "",
+                            "title": "Включения в KEV по месяцам",
+                            "params": {},
+                            "chartId": "1",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": false,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      },
+                      "namespace": "default"
+                    },
+                    {
+                      "id": "Wd2",
+                      "type": "widget",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "T2",
+                            "hint": "",
+                            "title": "Производители и проекты по числу CVE",
+                            "params": {},
+                            "chartId": "2",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": false,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      },
+                      "namespace": "default"
+                    },
+                    {
+                      "id": "Wd3",
+                      "type": "widget",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "T3",
+                            "hint": "",
+                            "title": "Связь с кампаниями программ-вымогателей",
+                            "params": {},
+                            "chartId": "3",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": false,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      },
+                      "namespace": "default"
+                    },
+                    {
+                      "id": "Wd4",
+                      "type": "widget",
+                      "data": {
+                        "tabs": [
+                          {
+                            "id": "T4",
+                            "hint": "",
+                            "title": "Интервал до срока CISA относительно порога",
+                            "params": {},
+                            "chartId": "4",
+                            "isDefault": true,
+                            "autoHeight": false,
+                            "enableHint": false,
+                            "description": "",
+                            "enableDescription": false
+                          }
+                        ],
+                        "hideTitle": false,
+                        "backgroundSettings": {
+                          "color": {}
+                        }
+                      },
+                      "namespace": "default"
+                    },
+                    {
+                      "id": "foot",
+                      "type": "text",
+                      "data": {
+                        "text": "**Как читать результаты.** Статус «Неизвестно» означает, что каталог не подтверждает связь с программами-вымогателями. Интервал отсчитывается от даты включения до даты, указанной CISA. Он не показывает, когда установлено исправление. Применимость к конкретной системе и требования российского права оценивают отдельно.",
+                        "autoHeight": false,
+                        "background": {
+                          "color": "transparent"
+                        }
+                      },
+                      "namespace": "default"
+                    }
+                  ],
+                  "aliases": {},
+                  "connections": [
+                    {
+                      "from": "Dy",
+                      "to": "T1",
+                      "kind": "ignore"
+                    },
+                    {
+                      "from": "Dy",
+                      "to": "T2",
+                      "kind": "ignore"
+                    },
+                    {
+                      "from": "Dy",
+                      "to": "T3",
+                      "kind": "ignore"
+                    },
+                    {
+                      "from": "Dy",
+                      "to": "Vn",
+                      "kind": "ignore"
+                    },
+                    {
+                      "from": "Dy",
+                      "to": "Yr",
+                      "kind": "ignore"
+                    },
+                    {
+                      "from": "Vn",
+                      "to": "Dy",
+                      "kind": "ignore"
+                    },
+                    {
+                      "from": "Yr",
+                      "to": "Dy",
+                      "kind": "ignore"
+                    }
+                  ]
+                }
+              ]
+            },
+            "version": 2
+          }
+        }
+      },
+      "dataset": {
+        "5": {
+          "dataset": {
+            "name": "KEV · Датасет",
+            "rls2": {},
+            "sources": [
+              {
+                "id": "1c7c2971-39f4-53dd-9cd0-5ed7704ba46d",
+                "error": null,
+                "title": "KEV_DataLens.csv",
+                "valid": true,
+                "virtual": false,
+                "managed_by": "user",
+                "parameters": {
+                  "manual": false,
+                  "origin_source_id": "c2e73cd3-9a4a-5969-b892-af70deb31b8a"
+                },
+                "raw_schema": [
+                  {
+                    "name": "cve_id",
+                    "title": "cve_id",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "vendor",
+                    "title": "vendor",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "product",
+                    "title": "product",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "added_date",
+                    "title": "added_date",
+                    "nullable": true,
+                    "user_type": "date",
+                    "description": "",
+                    "native_type": {
+                      "name": "date",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "added_year",
+                    "title": "added_year",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "added_month",
+                    "title": "added_month",
+                    "nullable": true,
+                    "user_type": "date",
+                    "description": "",
+                    "native_type": {
+                      "name": "date",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "due_date",
+                    "title": "due_date",
+                    "nullable": true,
+                    "user_type": "date",
+                    "description": "",
+                    "native_type": {
+                      "name": "date",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "window_days",
+                    "title": "window_days",
+                    "nullable": true,
+                    "user_type": "integer",
+                    "description": "",
+                    "native_type": {
+                      "name": "int64",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  },
+                  {
+                    "name": "ransomware_status",
+                    "title": "ransomware_status",
+                    "nullable": true,
+                    "user_type": "string",
+                    "description": "",
+                    "native_type": {
+                      "name": "string",
+                      "native_type_class_name": "generic_native_type"
+                    },
+                    "lock_aggregation": false,
+                    "has_auto_aggregation": false
+                  }
+                ],
+                "source_type": "FILE_S3_TABLE",
+                "connection_id": "6",
+                "index_info_set": null
+              }
+            ],
+            "description": "Открытый каталог CISA KEV с датами включения по 18.12.2026. Одна строка соответствует одной записи CVE.",
+            "revision_id": null,
+            "result_schema": [
+              {
+                "cast": "string",
+                "guid": "cve_id_ssla",
+                "type": "DIMENSION",
+                "title": "cve_id",
+                "valid": true,
+                "hidden": false,
+                "source": "cve_id",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "vendor_ssla",
+                "type": "DIMENSION",
+                "title": "vendor",
+                "valid": true,
+                "hidden": false,
+                "source": "vendor",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "product_ssla",
+                "type": "DIMENSION",
+                "title": "product",
+                "valid": true,
+                "hidden": false,
+                "source": "product",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "date",
+                "guid": "added_date_ssla",
+                "type": "DIMENSION",
+                "title": "added_date",
+                "valid": true,
+                "hidden": false,
+                "source": "added_date",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "date",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "date",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "added_year_ssla",
+                "type": "DIMENSION",
+                "title": "added_year",
+                "valid": true,
+                "hidden": false,
+                "source": "added_year",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "date",
+                "guid": "added_month_ssla",
+                "type": "DIMENSION",
+                "title": "added_month",
+                "valid": true,
+                "hidden": false,
+                "source": "added_month",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "date",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "date",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "date",
+                "guid": "due_date_ssla",
+                "type": "DIMENSION",
+                "title": "due_date",
+                "valid": true,
+                "hidden": false,
+                "source": "due_date",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "date",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "date",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "window_days_ssla",
+                "type": "DIMENSION",
+                "title": "window_days",
+                "valid": true,
+                "hidden": false,
+                "source": "window_days",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "string",
+                "guid": "ransomware_status_ssla",
+                "type": "DIMENSION",
+                "title": "ransomware_status",
+                "valid": true,
+                "hidden": false,
+                "source": "ransomware_status",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "calc_mode": "direct",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": false,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "629344b3-0d70-5e27-b5f5-1a7d79399830",
+                "type": "DIMENSION",
+                "title": "short_window_days",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "parameter",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "",
+                "default_value": 14,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": true,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "integer",
+                "guid": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                "type": "MEASURE",
+                "title": "Количество CVE",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "COUNTD([cve_id])",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "integer",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "COUNTD([cve_id_ssla])",
+                "default_value": null,
+                "autoaggregated": true,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "integer",
+                "aggregation_locked": true,
+                "has_auto_aggregation": true
+              },
+              {
+                "cast": "string",
+                "guid": "2e7526af-f21e-5510-86f3-ff5371420657",
+                "type": "DIMENSION",
+                "title": "Статус ransomware",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "IF [ransomware_status] = \"Known\" THEN \"Подтверждена связь\" ELSE \"Неизвестно\" END",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "IF [ransomware_status_ssla] = \"Known\" THEN \"Подтверждена связь\" ELSE \"Неизвестно\" END",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": true,
+                "has_auto_aggregation": false
+              },
+              {
+                "cast": "float",
+                "guid": "33803efb-e66a-5038-9ff4-9996ae4a832c",
+                "type": "MEASURE",
+                "title": "Доля подтверждённых",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "SUM(IF [ransomware_status] = \"Known\" THEN 1 ELSE 0 END) / COUNTD([cve_id])",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "float",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "SUM(IF [ransomware_status_ssla] = \"Known\" THEN 1 ELSE 0 END) / COUNTD([cve_id_ssla])",
+                "default_value": null,
+                "autoaggregated": true,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "float",
+                "aggregation_locked": true,
+                "has_auto_aggregation": true
+              },
+              {
+                "cast": "string",
+                "guid": "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5",
+                "type": "DIMENSION",
+                "title": "Категория срока",
+                "valid": true,
+                "hidden": false,
+                "source": "",
+                "formula": "IF [window_days] <= [short_window_days] THEN \"Не более порога\" ELSE \"Свыше порога\" END",
+                "virtual": false,
+                "avatar_id": null,
+                "calc_mode": "formula",
+                "data_type": "string",
+                "managed_by": "user",
+                "aggregation": "none",
+                "description": "",
+                "ui_settings": "",
+                "guid_formula": "IF [window_days_ssla] <= [629344b3-0d70-5e27-b5f5-1a7d79399830] THEN \"Не более порога\" ELSE \"Свыше порога\" END",
+                "default_value": null,
+                "autoaggregated": false,
+                "lock_aggregation": false,
+                "value_constraint": null,
+                "initial_data_type": "string",
+                "aggregation_locked": true,
+                "has_auto_aggregation": false
+              }
+            ],
+            "query_settings": {},
+            "source_avatars": [
+              {
+                "id": "a3de60c2-7241-57ac-9cfc-67aabecfe73c",
+                "title": "KEV_DataLens.csv",
+                "valid": true,
+                "is_root": true,
+                "virtual": false,
+                "source_id": "1c7c2971-39f4-53dd-9cd0-5ed7704ba46d",
+                "managed_by": "user"
+              }
+            ],
+            "preview_enabled": true,
+            "avatar_relations": [],
+            "component_errors": {
+              "items": []
+            },
+            "template_enabled": false,
+            "result_schema_aux": {
+              "inter_dependencies": {
+                "deps": [
+                  {
+                    "dep_field_id": "d9e4724d-3abf-5223-826c-78b9440a67cb",
+                    "ref_field_ids": [
+                      "cve_id_ssla"
+                    ]
+                  },
+                  {
+                    "dep_field_id": "2e7526af-f21e-5510-86f3-ff5371420657",
+                    "ref_field_ids": [
+                      "ransomware_status_ssla"
+                    ]
+                  },
+                  {
+                    "dep_field_id": "33803efb-e66a-5038-9ff4-9996ae4a832c",
+                    "ref_field_ids": [
+                      "ransomware_status_ssla",
+                      "cve_id_ssla"
+                    ]
+                  },
+                  {
+                    "dep_field_id": "2ada3d8a-ecf3-5af0-a0a4-d226ea3fdab5",
+                    "ref_field_ids": [
+                      "window_days_ssla",
+                      "629344b3-0d70-5e27-b5f5-1a7d79399830"
+                    ]
+                  }
+                ]
+              }
+            },
+            "obligatory_filters": [],
+            "data_export_forbidden": false,
+            "load_preview_by_default": true,
+            "cache_invalidation_source": {
+              "sql": null,
+              "mode": "off",
+              "field": null,
+              "filters": [],
+              "cache_invalidation_error": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "hash": "unsigned-manual-template"
+}
