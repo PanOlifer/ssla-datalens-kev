@@ -5,7 +5,7 @@
       "connection": {
         "6": {
           "connection": {
-            "name": "KEV · CSV",
+            "name": "KEV - CSV",
             "db_type": "file",
             "sources": [
               {
@@ -99,7 +99,7 @@
                           "aggregation_locked": false,
                           "has_auto_aggregation": false,
                           "datasetId": "5",
-                          "datasetName": "KEV · Датасет",
+                          "datasetName": "KEV - Датасет",
                           "id": "dimension-5"
                         }
                       ],
@@ -159,7 +159,7 @@
                           "aggregation_locked": true,
                           "has_auto_aggregation": true,
                           "datasetId": "5",
-                          "datasetName": "KEV · Датасет",
+                          "datasetName": "KEV - Датасет",
                           "id": "measure-10"
                         }
                       ],
@@ -353,7 +353,7 @@
                           "aggregation_locked": false,
                           "has_auto_aggregation": false,
                           "datasetId": "5",
-                          "datasetName": "KEV · Датасет",
+                          "datasetName": "KEV - Датасет",
                           "id": "dimension-1"
                         },
                         {
@@ -382,7 +382,7 @@
                           "aggregation_locked": true,
                           "has_auto_aggregation": true,
                           "datasetId": "5",
-                          "datasetName": "KEV · Датасет",
+                          "datasetName": "KEV - Датасет",
                           "id": "measure-10"
                         }
                       ],
@@ -516,7 +516,7 @@
                     "aggregation_locked": true,
                     "has_auto_aggregation": true,
                     "datasetId": "5",
-                    "datasetName": "KEV · Датасет",
+                    "datasetName": "KEV - Датасет",
                     "id": "measure-10",
                     "mode": "absolute",
                     "formatting": {
@@ -567,6 +567,19 @@
                     {
                       "id": "dimensions",
                       "type": "dimensions",
+                      "items": [],
+                      "title": "section_categories",
+                      "required": false,
+                      "settings": {},
+                      "iconProps": {},
+                      "allowedTypes": {},
+                      "allowedDataTypes": {},
+                      "allowedFinalTypes": {},
+                      "capacity": 1
+                    },
+                    {
+                      "id": "colors",
+                      "type": "colors",
                       "items": [
                         {
                           "cast": "string",
@@ -594,23 +607,10 @@
                           "aggregation_locked": true,
                           "has_auto_aggregation": false,
                           "datasetId": "5",
-                          "datasetName": "KEV · Датасет",
+                          "datasetName": "KEV - Датасет",
                           "id": "dimension-11"
                         }
                       ],
-                      "title": "section_categories",
-                      "required": false,
-                      "settings": {},
-                      "iconProps": {},
-                      "allowedTypes": {},
-                      "allowedDataTypes": {},
-                      "allowedFinalTypes": {},
-                      "capacity": 1
-                    },
-                    {
-                      "id": "colors",
-                      "type": "colors",
-                      "items": [],
                       "title": "section_color",
                       "required": false,
                       "settings": {},
@@ -650,7 +650,7 @@
                           "aggregation_locked": true,
                           "has_auto_aggregation": true,
                           "datasetId": "5",
-                          "datasetName": "KEV · Датасет",
+                          "datasetName": "KEV - Датасет",
                           "id": "measure-10"
                         }
                       ],
@@ -792,7 +792,7 @@
                     "aggregation_locked": true,
                     "has_auto_aggregation": true,
                     "datasetId": "5",
-                    "datasetName": "KEV · Датасет",
+                    "datasetName": "KEV - Датасет",
                     "id": "measure-10",
                     "mode": "absolute"
                   }
@@ -855,7 +855,7 @@
                           "aggregation_locked": true,
                           "has_auto_aggregation": false,
                           "datasetId": "5",
-                          "datasetName": "KEV · Датасет",
+                          "datasetName": "KEV - Датасет",
                           "id": "dimension-13"
                         }
                       ],
@@ -915,7 +915,7 @@
                           "aggregation_locked": true,
                           "has_auto_aggregation": true,
                           "datasetId": "5",
-                          "datasetName": "KEV · Датасет",
+                          "datasetName": "KEV - Датасет",
                           "id": "measure-10"
                         }
                       ],
@@ -1395,7 +1395,7 @@
       "dataset": {
         "5": {
           "dataset": {
-            "name": "KEV · Датасет",
+            "name": "KEV - Датасет",
             "rls2": {},
             "sources": [
               {

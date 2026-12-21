@@ -21,6 +21,15 @@ class TestImport(unittest.TestCase):
         with (ROOT / 'KEV_DataLens.csv').open(encoding="utf-8-sig", newline="") as fp:
             cls.rows = list(csv.DictReader(fp))
 
+    def test_entry_names(self):
+        # Правило для имён объектов из формы импорта DataLens.
+        outer = "A-Za-zА-Яа-яЁё0-9_@()%"
+        inner = outer + ".,:;'|–—−$*& -"
+        for scope, objects in self.entries.items():
+            for obj in objects.values():
+                name = obj[scope]["name"]
+                self.assertRegex(name, f"^[{outer}](?:[{inner}]*[{outer}])?$")
+
     def test_file_fields(self):
         src, = self.ds['sources']
         file, = self.entries['connection'][src['connection_id']]['connection']['sources']
@@ -50,6 +59,11 @@ class TestImport(unittest.TestCase):
         for i, widget in self.widgets.items():
             shared = widget['widget']['data']['shared']
             self.assertEqual(shared['datasetsIds'],['5'])
+            if shared['visualization']['id'] == 'donut':
+                slots = {p['id']: p['items'] for p in shared['visualization']['placeholders']}
+                self.assertFalse(slots['dimensions'])
+                self.assertEqual([f['title'] for f in slots['colors']], ['Статус ransomware'])
+                self.assertEqual([f['title'] for f in slots['measures']], ['Количество CVE'])
             dims = []
             for part in shared['visualization']['placeholders']:
                 for field in part['items']:
